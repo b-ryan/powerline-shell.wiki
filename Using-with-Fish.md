@@ -13,7 +13,7 @@ set -x PYENV_GLOBAL_VERSION (pyenv global)
 function fish_prompt
     set prev_PYENV_VERSION $PYENV_VERSION
     set -x PYENV_VERSION $PYENV_GLOBAL_VERSION
-    /Users/max/.pyenv/shims/powerline-shell --shell bare $status
+    powerline-shell --shell bare $status
     set -x PYENV_VERSION prev_PYENV_VERSION
 end
 ```
